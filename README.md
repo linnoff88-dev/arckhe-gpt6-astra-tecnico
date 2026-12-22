@@ -1,27 +1,28 @@
-[![arckhe-gpt6-astra-tecnico — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt6-astra-tecnico/)
-
 # arckhe-gpt6-astra-tecnico — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-gpt6-astra-tecnico](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt6-astra-tecnico/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-gpt6-astra-tecnico/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-gpt6-astra-tecnico/](https://linnoff88-dev.github.io/arckhe-gpt6-astra-tecnico/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `build/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `FALHAS.md`
+- `assets`
+- `build`
+- `curso`
+- `en`
+- `es`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N12)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-gpt6-astra-tecnico/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-gpt6-astra-tecnico)
+Outros projetos do núcleo **N12** — 3D, visual e criativo:
+
+- [astra3d](https://linnoff88-dev.github.io/arckhe-astra3d/guia/)
+- [foto-muda-so-o-detalhe](https://linnoff88-dev.github.io/arckhe-foto-muda-so-o-detalhe/guia/)
+- [astra63-lab](https://linnoff88-dev.github.io/arckhe-astra63-lab/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-gpt6-astra-tecnico](https://github.com/linnoff88-dev/arckhe-gpt6-astra-tecnico)
+ARCKHÉ AI · [arckhe-gpt6-astra-tecnico](https://github.com/linnoff88-dev/arckhe-gpt6-astra-tecnico)
